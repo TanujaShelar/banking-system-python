@@ -1,2 +1,13 @@
 # banking-system-python
-This project was developed as part of learning with guidance from Tutedude.
+# Banking Management System 💳
+
+A Python CLI banking application.
+
+## Features
+- Check balance
+- Deposit money
+- Withdraw money
+- KYC update
+
+## Tech Used
+- Python
